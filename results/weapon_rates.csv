@@ -1,0 +1,245 @@
+rank,local_authority,incidents,population,rate_per_100k
+1,Westminster,129,219396,58.80
+2,Derby,130,248752,52.26
+3,Norwich,66,132512,49.81
+4,Nottingham,148,305680,48.42
+5,Darlington,50,105564,47.36
+6,Stoke-on-Trent,114,249008,45.78
+7,Kingston upon Hull,117,256406,45.63
+8,Lambeth,138,303086,45.53
+9,Scarborough,47,108793,43.20
+10,Islington,89,206125,43.18
+11,Torbay,56,130959,42.76
+12,Plymouth,108,256384,42.12
+13,Tower Hamlets,104,254096,40.93
+14,Hackney,100,246270,40.61
+15,Thanet,53,134186,39.50
+16,Doncaster,119,302402,39.35
+17,Luton,77,203201,37.89
+18,Haringey,96,254926,37.66
+19,Liverpool,170,466415,36.45
+20,Kensington and Chelsea,57,158649,35.93
+21,Newham,109,307984,35.39
+22,Lewisham,97,275885,35.16
+23,Southwark,100,288283,34.69
+24,Oxford,51,151906,33.57
+25,Cardiff,110,346090,31.78
+26,Hammersmith and Fulham,58,182493,31.78
+27,Bedford,50,157479,31.75
+28,South Tyneside,47,148127,31.73
+29,Newcastle upon Tyne,88,280177,31.41
+30,North East Lincolnshire,50,159616,31.33
+31,Manchester,157,503127,31.20
+32,Salford,72,233933,30.78
+33,Exeter,36,117773,30.57
+34,Medway,79,263925,29.93
+35,Tendring,41,138048,29.70
+36,Chesterfield,30,103788,28.91
+37,Croydon,105,363378,28.90
+38,Leicester,94,329839,28.50
+39,Brent,88,311215,28.28
+40,Sheffield,156,552698,28.23
+41,Southend-on-Sea,49,173658,28.22
+42,Enfield,88,312466,28.16
+43,Barnsley,64,231221,27.68
+44,Wigan,87,317849,27.37
+45,Milton Keynes,68,248821,27.33
+46,Canterbury,41,151145,27.13
+47,Slough,38,140205,27.10
+48,Leeds,203,751485,27.01
+49,Ipswich,36,133384,26.99
+50,Mansfield,28,104466,26.80
+51,Swansea,64,239023,26.78
+52,Sunderland,73,275506,26.50
+53,Barking and Dagenham,49,185911,26.36
+54,Middlesbrough,36,138412,26.01
+55,Waltham Forest,67,258249,25.94
+56,Oldham,58,224897,25.79
+57,Knowsley,37,145893,25.36
+58,Kirklees,105,422458,24.85
+59,York,49,198051,24.74
+60,The Vale of Glamorgan,31,126336,24.54
+61,Welwyn Hatfield,27,110535,24.43
+62,Neath Port Talbot,33,139812,23.60
+63,Bradford,122,522452,23.35
+64,Bassetlaw,26,112863,23.04
+65,Bridgend,32,139178,22.99
+66,Stockton-on-Tees,44,191610,22.96
+67,Reading,35,155698,22.48
+68,Nuneaton and Bedworth,28,125252,22.35
+69,Tameside,49,219324,22.34
+70,Wakefield,72,325837,22.10
+71,Amber Valley,27,122309,22.08
+72,Hounslow,56,253957,22.05
+73,Birmingham,235,1073045,21.90
+74,Rotherham,56,257280,21.77
+75,Bury,40,185060,21.61
+76,Greenwich,55,254557,21.61
+77,Erewash,24,112081,21.41
+78,Carlisle,23,107524,21.39
+79,Gloucester,26,121688,21.37
+80,Camden,47,220338,21.33
+81,Bristol,90,428234,21.02
+82,Ealing,71,338449,20.98
+83,Rochdale,44,211699,20.78
+84,Wrexham,28,134844,20.76
+85,Basildon,36,174497,20.63
+86,County Durham,104,513242,20.26
+87,Southampton,48,236882,20.26
+88,Calderdale,41,203826,20.12
+89,Portsmouth,41,205056,19.99
+90,North Tyneside,40,200801,19.92
+91,Stratford-on-Avon,24,120485,19.92
+92,Stafford,26,130869,19.87
+93,Blackpool,28,142065,19.71
+94,King's Lynn and West Norfolk,29,147451,19.67
+95,Thurrock,31,157705,19.66
+96,Warwick,27,137648,19.62
+97,Shepway,21,107969,19.45
+98,Redcar and Cleveland,26,135177,19.23
+99,Telford and Wrekin,32,166641,19.20
+100,Gateshead,38,200214,18.98
+101,Dover,21,111674,18.80
+102,Redbridge,52,278970,18.64
+103,North Lincolnshire,31,167446,18.51
+104,East Staffordshire,21,113583,18.49
+105,Wolverhampton,46,249470,18.44
+106,Hillingdon,50,273936,18.25
+107,Wirral,58,319783,18.14
+108,Rhondda Cynon Taf,42,234410,17.92
+109,Preston,25,140202,17.83
+110,Ashfield,21,119497,17.57
+111,Tonbridge and Malling,21,120805,17.38
+112,Swale,23,135835,16.93
+113,Maidstone,26,155143,16.76
+114,Chelmsford,28,168310,16.64
+115,Broxtowe,18,109487,16.44
+116,Sefton,45,273790,16.44
+117,Peterborough,30,183631,16.34
+118,Gravesham,16,101720,15.73
+119,Blackburn with Darwen,23,147489,15.59
+120,Aylesbury Vale,27,174137,15.51
+121,Shropshire,47,306129,15.35
+122,Northumberland,48,316028,15.19
+123,Halton,19,125746,15.11
+124,Rugby,15,100075,14.99
+125,St. Helens,26,175308,14.83
+126,Gwynedd,18,121874,14.77
+127,Dacorum,21,144847,14.50
+128,Worthing,15,104640,14.33
+129,Chorley,15,107155,14.00
+130,Harrow,33,239056,13.80
+131,Carmarthenshire,25,183777,13.60
+132,Brighton and Hove,37,273369,13.53
+133,Havering,32,237232,13.49
+134,Wycombe,23,171644,13.40
+135,Bolton,37,276786,13.37
+136,Cornwall,70,532273,13.15
+137,Crawley,14,106597,13.13
+138,Herefordshire,24,183477,13.08
+139,Bournemouth,24,183491,13.08
+140,Central Bedfordshire,33,254381,12.97
+141,Cheshire West and Chester,42,329608,12.74
+142,Ashford,15,117956,12.72
+143,Cherwell,18,141868,12.69
+144,St Edmundsbury,14,111008,12.61
+145,Wandsworth,38,306995,12.38
+146,Warrington,25,202228,12.36
+147,Coventry,39,316960,12.30
+148,Sevenoaks,14,114893,12.19
+149,Waveney,14,115254,12.15
+150,St Albans,17,140664,12.09
+151,Barnet,43,356386,12.07
+152,Harrogate,19,157869,12.04
+153,Hertsmere,12,100031,12.00
+154,South Lakeland,12,103658,11.58
+155,Colchester,20,173074,11.56
+156,Merton,23,199693,11.52
+157,Bracknell Forest,13,113205,11.48
+158,Sandwell,35,308063,11.36
+159,Teignbridge,14,124220,11.27
+160,Wychavon,13,116944,11.12
+161,Sedgemoor,12,114588,10.47
+162,Walsall,28,269323,10.40
+163,Bromley,32,309392,10.34
+164,Newport,15,145736,10.29
+165,Breckland,13,130491,9.96
+166,Rushcliffe,11,111129,9.90
+167,Trafford,22,226578,9.71
+168,Newcastle-under-Lyme,12,123871,9.69
+169,Newark and Sherwood,11,114817,9.58
+170,Swindon,20,209156,9.56
+171,Conwy,11,115228,9.55
+172,Northampton,20,212069,9.43
+173,Isle of Wight,13,138265,9.40
+174,Lancaster,13,138375,9.39
+175,Arun,14,149518,9.36
+176,Solihull,19,206674,9.19
+177,Havant,11,120684,9.11
+178,South Norfolk,11,124012,8.87
+179,North Hertfordshire,11,127114,8.65
+180,Cheltenham,10,115732,8.64
+181,Sutton,16,190146,8.41
+182,North Somerset,17,202566,8.39
+183,Basingstoke and Deane,14,167799,8.34
+184,Vale of White Horse,10,120988,8.27
+185,Taunton Deane,9,110187,8.17
+186,Kingston upon Thames,13,160060,8.12
+187,Stockport,23,283275,8.12
+188,Cambridge,10,123867,8.07
+189,Chichester,9,113794,7.91
+190,Tunbridge Wells,9,115049,7.82
+191,Winchester,9,116595,7.72
+192,Dudley,24,312925,7.67
+193,Hinckley and Bosworth,8,105078,7.61
+194,Cheshire East,28,370127,7.56
+195,East Riding of Yorkshire,25,334179,7.48
+196,South Oxfordshire,10,134257,7.45
+197,South Staffordshire,8,108131,7.40
+198,Pembrokeshire,9,122439,7.35
+199,Charnwood,12,166100,7.22
+200,Epping Forest,9,124659,7.22
+201,Gedling,8,113543,7.05
+202,Lichfield,7,100654,6.95
+203,Windsor and Maidenhead,10,144560,6.92
+204,Bexley,16,231997,6.90
+205,South Kesteven,9,133788,6.73
+206,East Lindsey,9,136401,6.60
+207,Flintshire,10,152506,6.56
+208,Richmond upon Thames,12,186990,6.42
+209,West Lancashire,7,110685,6.32
+210,Fareham,7,111581,6.27
+211,South Somerset,10,161243,6.20
+212,East Devon,8,132457,6.04
+213,Huntingdonshire,10,169508,5.90
+214,Reigate and Banstead,8,137835,5.80
+215,Mendip,6,109279,5.49
+216,Braintree,8,147084,5.44
+217,Poole,8,147645,5.42
+218,Test Valley,6,116398,5.15
+219,South Ribble,5,109057,4.58
+220,Horsham,6,131301,4.57
+221,West Berkshire,7,153822,4.55
+222,Powys,6,132976,4.51
+223,East Hertfordshire,6,137687,4.36
+224,Mid Sussex,6,139860,4.29
+225,Wokingham,6,154380,3.89
+226,South Gloucestershire,10,262767,3.81
+227,Wyre,4,107749,3.71
+228,North Kesteven,4,107766,3.71
+229,Stroud,4,112779,3.55
+230,Bath and North East Somerset,6,176016,3.41
+231,Wiltshire,15,470981,3.18
+232,North Norfolk,3,101499,2.96
+233,Guildford,4,137183,2.92
+234,New Forest,5,176462,2.83
+235,Caerphilly,5,178806,2.80
+236,Suffolk Coastal,3,124298,2.41
+237,Elmbridge,3,130875,2.29
+238,East Hampshire,2,115608,1.73
+239,Broadland,2,124646,1.60
+240,Eastleigh,2,125199,1.60
+241,South Cambridgeshire,2,148755,1.34
+242,Wealden,2,148915,1.34
+243,Waverley,0,121572,0.00
+243,West Oxfordshire,0,104779,0.00

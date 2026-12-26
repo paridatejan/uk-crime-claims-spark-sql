@@ -1,0 +1,7 @@
+pyspark==3.5.4
+duckdb
+pandas
+numpy
+scipy
+matplotlib
+pymannkendall
